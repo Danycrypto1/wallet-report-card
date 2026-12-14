@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: ui-serif, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  --color-paper: #f3efe6;
+  --color-card: #fffdf8;
+  --color-ink: #16181c;
+  --color-muted: #6b6f76;
+  --color-line: #ddd6c7;
+  --color-gain: #0d6b4b;
+  --color-loss: #b3261e;
+  --color-gainbg: #dff1e8;
+  --color-lossbg: #f8e1de;
+}
+
+html { color-scheme: light; }
+body { background: var(--color-paper); color: var(--color-ink); }
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+@keyframes shimmer { 0% { background-position: -300px 0; } 100% { background-position: 300px 0; } }
+.skel { background: linear-gradient(90deg, #ece6d8 25%, #f6f1e5 50%, #ece6d8 75%); background-size: 600px 100%; animation: shimmer 1.4s infinite linear; border-radius: 6px; }

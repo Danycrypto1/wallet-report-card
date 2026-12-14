@@ -1,0 +1,14 @@
+/node_modules
+/.next/
+/out/
+/build
+.env*
+!.env.example
+.DS_Store
+*.log
+/probe
+/shots
+/.vercel
+*.tsbuildinfo
+AGENTS.md
+CLAUDE.md
