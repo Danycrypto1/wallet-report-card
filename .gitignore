@@ -12,3 +12,4 @@
 *.tsbuildinfo
 AGENTS.md
 CLAUDE.md
+.vercel
